@@ -146,6 +146,7 @@ function App() {
   const [scrolled, setScrolled] = useState(false);
   const [gallery, setGallery] = useState<GalleryState | null>(null);
   const [prsOpen, setPrsOpen] = useState(false);
+  const [showArchived, setShowArchived] = useState(false);
   const [pulls, setPulls] = useState<GithubPull[]>([]);
   const [prsStatus, setPrsStatus] = useState<"idle" | "loading" | "ready" | "error">("idle");
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -619,19 +620,34 @@ function App() {
         {/* ============ 05 ARQUIVADOS ============ */}
         <section className="block block-quiet" id="arquivados">
           <div className="frame">
-            <BlockHead title={sc.heads.archived} meta={sc.archivedNote} />
-            <ul className="archive">
-              {sc.archived.map((item) => (
-                <li key={item.name}>
-                  <a href={item.href} target="_blank" rel="noreferrer">
-                    <span className="archive-name">{item.name}</span>
-                    <span className="archive-text">{item.text}</span>
-                    <span className="mono archive-lang">{item.lang}</span>
-                    <ArrowUpRight size={16} />
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <div className="archive-head">
+              <BlockHead title={sc.heads.archived} meta={sc.archivedNote} />
+              <button
+                type="button"
+                className="archive-toggle mono"
+                aria-expanded={showArchived}
+                aria-controls="arquivados-lista"
+                onClick={() => setShowArchived((prev) => !prev)}
+              >
+                {showArchived
+                  ? sc.archivedToggle.hide
+                  : `${sc.archivedToggle.show} (${sc.archived.length})`}
+              </button>
+            </div>
+            {showArchived && (
+              <ul className="archive" id="arquivados-lista">
+                {sc.archived.map((item) => (
+                  <li key={item.name}>
+                    <a href={item.href} target="_blank" rel="noreferrer">
+                      <span className="archive-name">{item.name}</span>
+                      <span className="archive-text">{item.text}</span>
+                      <span className="mono archive-lang">{item.lang}</span>
+                      <ArrowUpRight size={16} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         </section>
 

@@ -41,14 +41,13 @@ export const zenify = {
   desktop: {
     home: shot("zenify", "desktop-home"),
     player: shot("zenify", "desktop-player"),
-    lyrics: shot("zenify", "desktop-player-lyrics"),
-    queue: shot("zenify", "desktop-queue"),
+    free: shot("zenify", "desktop-downloads"),
+    import: shot("zenify", "desktop-library"),
     sync: shot("zenify", "desktop-local-sync"),
     recap: shot("zenify", "desktop-recap"),
   },
   compact: {
     player: { src: shot("zenify", "narrow-player"), height: 791 },
-    lyrics: { src: shot("zenify", "narrow-lyrics"), height: 761 },
   },
 };
 

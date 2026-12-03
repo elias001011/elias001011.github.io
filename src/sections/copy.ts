@@ -81,6 +81,7 @@ const pt = {
     theme: "Trocar tema",
   },
   archivedNote: "Projetos encerrados. O código continua no GitHub.",
+  archivedToggle: { show: "Mostrar arquivados", hide: "Ocultar arquivados" },
   archived: [
     { name: "Musify Desktop Port", text: "O Musify no Windows e no Linux. Virou a base do Zenify.", lang: "Dart", href: "https://github.com/elias001011/Musify-Desktop-Port" },
     { name: "Meteor", text: "Clima em tempo real com IA: web, landing e app Flutter.", lang: "TypeScript", href: "https://github.com/elias001011/Meteor" },
@@ -162,6 +163,7 @@ const en: SectionCopy = {
     theme: "Switch theme",
   },
   archivedNote: "Finished projects. The code is still on GitHub.",
+  archivedToggle: { show: "Show archived", hide: "Hide archived" },
   archived: [
     { name: "Musify Desktop Port", text: "Musify on Windows and Linux. It became the base of Zenify.", lang: "Dart", href: "https://github.com/elias001011/Musify-Desktop-Port" },
     { name: "Meteor", text: "Real-time weather with AI: web, landing page and Flutter app.", lang: "TypeScript", href: "https://github.com/elias001011/Meteor" },
@@ -241,6 +243,7 @@ const es: SectionCopy = {
     theme: "Cambiar tema",
   },
   archivedNote: "Proyectos cerrados. El código sigue en GitHub.",
+  archivedToggle: { show: "Mostrar archivados", hide: "Ocultar archivados" },
   archived: [
     { name: "Musify Desktop Port", text: "Musify en Windows y Linux. Fue la base de Zenify.", lang: "Dart", href: "https://github.com/elias001011/Musify-Desktop-Port" },
     { name: "Meteor", text: "Clima en tiempo real con IA: web, landing y app Flutter.", lang: "TypeScript", href: "https://github.com/elias001011/Meteor" },

@@ -4,7 +4,7 @@ import { zenify, type LanguageId } from "../content";
 import { zenifyCopy } from "./zenify-copy";
 import "./zenify.css";
 
-const views = ["player", "lyrics", "queue", "home", "recap", "sync"] as const;
+const views = ["player", "free", "import", "home", "recap", "sync"] as const;
 type View = (typeof views)[number];
 type Screenshot = { src: string; alt: string; height?: number };
 
@@ -17,7 +17,7 @@ export function ZenifyCase({ language, openLabel, onExpand }: {
   const copy = zenifyCopy[language];
   const [view, setView] = useState<View>("player");
   const [label, detail, alt] = copy.screens[view];
-  const compact = view === "player" || view === "lyrics" ? zenify.compact[view] : null;
+  const compact = view === "player" ? zenify.compact.player : null;
   const shot = { src: compact?.src ?? zenify.desktop[view], height: compact?.height, alt };
   const artStyle = { "--record-angle": `${views.indexOf(view) * 38}deg` } as CSSProperties;
 

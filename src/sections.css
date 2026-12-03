@@ -427,6 +427,23 @@ body.ready .navbar { animation: nav-drop 680ms var(--ease) both; }
 .block-quiet .block-head h2 { font-size: 1.15rem; letter-spacing: -0.02em; color: var(--light-55); }
 .block-quiet .block-index { color: var(--light-38); }
 
+.archive-head { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding-bottom: 18px; }
+.archive-head .block-head { flex: 1; padding-bottom: 0; }
+.archive-toggle {
+  padding: 6px 14px;
+  border: 1px solid var(--edge-strong);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  color: var(--light-70);
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+.archive-toggle:hover,
+.archive-toggle:focus-visible {
+  border-color: var(--light-38);
+  color: var(--light);
+  background: var(--light-05);
+}
+
 .archive { border-top: 1px solid var(--edge); }
 .archive li + li { border-top: 1px solid var(--edge); }
 
