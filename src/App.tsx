@@ -6,7 +6,6 @@ import {
   AudioLines,
   Building2,
   Check,
-  ChevronDown,
   Copy as CopyIcon,
   GitPullRequest,
   Github,
@@ -372,12 +371,6 @@ function App() {
           paletteLabel={`${copy.palette}: ${copy.paletteNames[paletteId].label}`}
           onNextPalette={() => setPaletteId((current) => palettes[(palettes.indexOf(current) + 1) % palettes.length])}
           labels={copy.scene}
-          footer={(
-            <a className="hero-scroll mono" href="#zenify">
-              <span>{copy.hero.scroll}</span>
-              <ChevronDown size={15} aria-hidden="true" />
-            </a>
-          )}
         >
           <h1 className="hero-name">elias001011</h1>
           <p className="hero-hint mono">{copy.scene.hint}</p>

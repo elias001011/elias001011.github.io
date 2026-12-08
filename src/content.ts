@@ -162,7 +162,6 @@ const pt = {
   hero: {
     primary: "Ver o Zenify",
     secondary: "Falar comigo",
-    scroll: "Role para Zenify",
   },
   scene: {
     toDark: "Mudar para o tema escuro",
@@ -268,7 +267,6 @@ const en: Copy = {
   hero: {
     primary: "See Zenify",
     secondary: "Contact me",
-    scroll: "Scroll to Zenify",
   },
   scene: {
     toDark: "Switch to the dark theme",
@@ -372,7 +370,6 @@ const es: Copy = {
   hero: {
     primary: "Ver Zenify",
     secondary: "Contactarme",
-    scroll: "Desliza a Zenify",
   },
   scene: {
     toDark: "Cambiar al tema oscuro",
