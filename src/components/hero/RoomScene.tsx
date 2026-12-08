@@ -30,6 +30,7 @@ type Props = {
   onNextPalette: () => void;
   labels: SceneLabels;
   children: ReactNode;
+  footer?: ReactNode;
 };
 
 /* A cena é desenhada numa grade fixa (a referência, 887 x 443, vezes 1,8).
@@ -255,7 +256,7 @@ const CODE = [
   [1236, 532, 30, "#7aa2d6"],
 ] as const;
 
-export function RoomScene({ theme, onToggleTheme, lampOn, onToggleLamp, curtainClosed, onToggleCurtain, paletteIndex, paletteLabel, onNextPalette, labels, children }: Props) {
+export function RoomScene({ theme, onToggleTheme, lampOn, onToggleLamp, curtainClosed, onToggleCurtain, paletteIndex, paletteLabel, onNextPalette, labels, children, footer }: Props) {
   const ref = useRef<HTMLElement>(null);
   const uid = useId().replace(/:/g, "");
   const [layout, setLayout] = useState<Layout | null>(null);
@@ -362,6 +363,7 @@ export function RoomScene({ theme, onToggleTheme, lampOn, onToggleLamp, curtainC
       {layout && <Drawing layout={layout} uid={uid} boot={boot} paletteIndex={paletteIndex} />}
 
       <div className="hero-content">{children}</div>
+      {footer}
 
       {layout && (
         <div className="scene-controls">
