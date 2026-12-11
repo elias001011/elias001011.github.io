@@ -296,7 +296,7 @@ function App() {
         <nav className="navbar-inner" aria-label={copy.navLabel}>
           <a className="brand" href="#inicio" aria-label="Elias" onClick={() => setMenuOpen(false)}>
             <span className="brand-avatar">
-              <img src={profileImage} alt="" decoding="async" />
+              <img src={profileImage} alt="" width={1400} height={1400} decoding="async" />
             </span>
             <span className="brand-word" aria-hidden="true">
               elias
