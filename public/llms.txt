@@ -13,6 +13,7 @@
 
 Zenify é uma edição comunitária do Musify mantida por Elias desde outubro de 2026 e distribuída sob a licença GPL-3.0. O app tem modo offline, fundo opcional nas cores do álbum, letras e fila integradas, retrospectiva mensal e sincronização criptografada de dados da biblioteca via Wi-Fi, sem conta nem servidor.
 
+- [Site do Zenify](https://elias001011.github.io/Zenify/): página oficial do player, em inglês, português e espanhol.
 - [Código e documentação do Zenify](https://github.com/elias001011/Zenify#readme): recursos, capturas, requisitos de instalação e créditos ao Musify.
 - [Última versão estável do Zenify](https://github.com/elias001011/Zenify/releases/latest): arquivos para Android, Linux e Windows, notas da versão e checksums.
 - [Licença do Zenify](https://github.com/elias001011/Zenify/blob/master/LICENSE): texto da GPL-3.0.

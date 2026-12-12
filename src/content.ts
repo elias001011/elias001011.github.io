@@ -34,6 +34,7 @@ export const profile = {
 };
 
 export const zenify = {
+  site: "/Zenify/",
   repo: "https://github.com/elias001011/Zenify",
   download: "https://github.com/elias001011/Zenify/releases/latest",
   fallbackVersion: "v0.3.4",

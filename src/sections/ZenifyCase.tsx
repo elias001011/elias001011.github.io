@@ -30,6 +30,7 @@ export function ZenifyCase({ language, openLabel, onExpand }: {
           <p className="zen-intro-text">{copy.intro}</p>
           <div className="zen-actions">
             <a className="zen-download" href={zenify.download}><Download size={16} />{copy.download}</a>
+            <a className="zen-source" href={zenify.site}>{copy.site}</a>
             <a className="zen-source" href={zenify.repo}>{copy.code}</a>
           </div>
         </header>

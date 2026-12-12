@@ -3,7 +3,7 @@ import type { LanguageId } from "../content";
 const pt = {
   tagline: "Música, sem ruído.",
   intro: "Player 100% grátis e de código aberto para Android, Linux e Windows. Sem conta, nunca pede pagamento e importa playlists de outros streamings.",
-  download: "Baixar o Zenify", code: "Código-fonte", views: "Explorar o Zenify", desktop: "Ver no desktop",
+  download: "Baixar o Zenify", site: "Site do Zenify", code: "Código-fonte", views: "Explorar o Zenify", desktop: "Ver no desktop",
   screens: {
     player: ["Player", "A cor da capa acompanha a faixa, com letras sincronizadas e fila já integradas.", "Player em janela compacta com capa, faixa, letras e fila"],
     free: ["100% Grátis", "Sem conta, sem anúncios e sem paywall. Nunca vai pedir pagamento ou assinatura.", "Zenify com modo offline, sem conta e sem anúncios"],
@@ -18,7 +18,7 @@ export const zenifyCopy: Record<LanguageId, typeof pt> = {
   en: {
     tagline: "Music without the noise.",
     intro: "100% free, open-source player for Android, Linux and Windows. No account required, never asks for payment, and imports from other streaming services.",
-    download: "Download Zenify", code: "Source code", views: "Explore Zenify", desktop: "See desktop view",
+    download: "Download Zenify", site: "Zenify website", code: "Source code", views: "Explore Zenify", desktop: "See desktop view",
     screens: {
       player: ["Player", "Album colours follow each track, with synced lyrics and queue built right in.", "Compact player with artwork, track, synced lyrics and queue"],
       free: ["100% Free", "No account, no ads, no paywall. It will never ask for payment or a subscription.", "Zenify with offline downloads, no account and no ads"],
@@ -31,7 +31,7 @@ export const zenifyCopy: Record<LanguageId, typeof pt> = {
   es: {
     tagline: "Música sin ruido.",
     intro: "Reproductor 100% gratis y de código abierto para Android, Linux y Windows. Sin cuenta, nunca pide pago e importa playlists de otros streamings.",
-    download: "Descargar Zenify", code: "Código fuente", views: "Explorar Zenify", desktop: "Ver en escritorio",
+    download: "Descargar Zenify", site: "Sitio de Zenify", code: "Código fuente", views: "Explorar Zenify", desktop: "Ver en escritorio",
     screens: {
       player: ["Reproductor", "Los colores de la portada acompañan la pista, con letras sincronizadas y cola integradas.", "Reproductor compacto con portada, pista, letras y cola"],
       free: ["100% Gratis", "Sin cuenta, sin anuncios y sin muros de pago. Nunca pedirá pago ni suscripción.", "Zenify con descargas sin conexión, sin cuenta y sin anuncios"],
